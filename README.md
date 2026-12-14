@@ -1,5 +1,5 @@
 # PoroNet
-PoroNet is an inherently interpretable pore graph neural network for predicting gas adsorption in metal-organic frameworks (MOFs). Its interpretability allows the extraction of quantitative contributions of individual pores to the total adsorption without the pore-level training data. PoroNet is constructed on top of pore graphs, which can be generated using code in this repo. The pore graph generation and pore-level energy histogram features will be later incorporated into our open-source structural analysis and visualization package, Mofography (unpublished). Stay tuned! <br>
+PoroNet is an inherently interpretable pore graph neural network for predicting gas adsorption in metal-organic frameworks (MOFs). Its interpretability allows the extraction of quantitative contributions of individual pores to the total adsorption without the pore-level training data. PoroNet is constructed on top of pore graphs, which can be generated using code in this repo. The pore graph generation and pore-level energy histogram features are now available in our open-source structural analysis and visualization package, [Mofography](https://github.com/mofography/mofography). A [tutorial](https://mofography.github.io/mofography/PoroNet.html) on using Mofography to build PoroNet is also available in its user manual. <br>
 
 ![PoroNet](workflow.jpg)
 
